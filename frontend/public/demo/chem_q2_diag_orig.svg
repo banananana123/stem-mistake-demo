@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 240" width="480" height="240">
+  <rect width="480" height="240" fill="#fafafa"/>
+  <path d="M 135 65 L 135 100 L 95 190 Q 92 200 104 200 L 196 200 Q 208 200 205 190 L 165 100 L 165 65" fill="none" stroke="#18181b" stroke-width="2.2"/>
+  <rect x="132" y="55" width="36" height="14" fill="#e4e4e7" stroke="#18181b" stroke-width="1.5"/>
+  <path d="M 150 55 L 150 38 L 270 38 L 270 85 L 295 85" fill="none" stroke="#18181b" stroke-width="2"/>
+  <rect x="295" y="70" width="115" height="30" fill="#ffffff" stroke="#18181b" stroke-width="2"/>
+  <rect x="355" y="73" width="10" height="24" fill="#52525b"/>
+  <text x="235" y="150" font-family="cursive, sans-serif" font-size="14" fill="#2563eb">CaCO₃ + HCl → CaCl₂ + H₂O + CO₂</text>
+  <text x="310" y="172" font-family="cursive, sans-serif" font-size="13" font-weight="700" fill="#dc2626">↑ Insert 2! Unbalanced!</text>
+  <path d="M 300 138 L 300 155" stroke="#dc2626" stroke-width="2"/>
+</svg>

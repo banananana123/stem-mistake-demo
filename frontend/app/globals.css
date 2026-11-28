@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-white text-zinc-900 antialiased selection:bg-zinc-900 selection:text-white;
+  }
+}
+
+/* Custom scrollbar for minimalist Linear/Notion look */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-zinc-300 rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-zinc-400;
+}
+
+/* KaTeX typography polish */
+.katex-display {
+  @apply my-3 overflow-x-auto overflow-y-hidden py-1;
+}
+
+.katex {
+  font-size: 1.02em;
+}

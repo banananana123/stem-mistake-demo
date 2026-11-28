@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 180" width="480" height="180">
+  <rect width="480" height="180" fill="#fafafa"/>
+  <g transform="translate(40, 48)">
+    <rect x="0" y="0" width="50" height="44" fill="#f4f4f5" stroke="#18181b" stroke-width="2"/>
+    <rect x="50" y="0" width="350" height="44" fill="#ffffff" stroke="#18181b" stroke-width="2"/>
+    <text x="25" y="28" text-anchor="middle" font-family="monospace" font-size="18" fill="#2563eb">1</text>
+    <text x="225" y="28" text-anchor="middle" font-family="monospace" font-size="18" fill="#2563eb">0 0 0 1 0 1 0</text>
+    <circle cx="25" cy="22" r="18" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+    <text x="25" y="72" text-anchor="middle" font-family="cursive, sans-serif" font-size="12" font-weight="700" fill="#dc2626">Sign flipped! Overflow!</text>
+  </g>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 240" width="480" height="240">
+  <rect width="480" height="240" fill="#ffffff"/>
+  <!-- Conical Flask -->
+  <path d="M 135 65 L 135 100 L 95 190 Q 92 200 104 200 L 196 200 Q 208 200 205 190 L 165 100 L 165 65" fill="none" stroke="#18181b" stroke-width="2.2"/>
+  <rect x="132" y="55" width="36" height="14" fill="#e4e4e7" stroke="#18181b" stroke-width="1.5"/>
+  <!-- Liquid & CaCO3 chips -->
+  <path d="M 105 170 L 195 170 L 204 192 Q 205 198 196 198 L 104 198 Q 95 198 96 192 Z" fill="#f4f4f5"/>
+  <circle cx="135" cy="190" r="4" fill="#18181b"/>
+  <circle cx="152" cy="192" r="4" fill="#18181b"/>
+  <circle cx="165" cy="189" r="3.5" fill="#18181b"/>
+  <!-- Delivery tube -->
+  <path d="M 150 55 L 150 38 L 270 38 L 270 85 L 295 85" fill="none" stroke="#18181b" stroke-width="2"/>
+  <!-- Gas Syringe -->
+  <rect x="295" y="70" width="115" height="30" fill="#ffffff" stroke="#18181b" stroke-width="2"/>
+  <rect x="355" y="73" width="10" height="24" fill="#52525b"/>
+  <line x1="365" y1="85" x2="435" y2="85" stroke="#18181b" stroke-width="3"/>
+  <text x="150" y="222" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#18181b">Excess HCl(aq) + Impure CaCO₃(s)</text>
+  <text x="352" y="58" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#18181b">Gas Syringe (CO₂)</text>
+</svg>

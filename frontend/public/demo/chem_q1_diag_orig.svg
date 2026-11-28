@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 250" width="460" height="250">
+  <rect width="460" height="250" fill="#fafafa"/>
+  <!-- Student forgot lone pair on top -->
+  <circle cx="230" cy="125" r="52" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <text x="230" y="131" text-anchor="middle" font-family="cursive, sans-serif" font-size="22" font-weight="700" fill="#2563eb">N</text>
+  <circle cx="152" cy="125" r="34" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <text x="142" y="131" text-anchor="middle" font-family="cursive, sans-serif" font-size="18" fill="#2563eb">H</text>
+  <circle cx="182" cy="118" r="3.5" fill="#2563eb"/>
+  <path d="M 178 130 L 186 138 M 186 130 L 178 138" stroke="#2563eb" stroke-width="2"/>
+  <circle cx="308" cy="125" r="34" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <text x="318" y="131" text-anchor="middle" font-family="cursive, sans-serif" font-size="18" fill="#2563eb">H</text>
+  <circle cx="278" cy="118" r="3.5" fill="#2563eb"/>
+  <path d="M 274 130 L 282 138 M 282 130 L 274 138" stroke="#2563eb" stroke-width="2"/>
+  <circle cx="230" cy="203" r="34" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <text x="230" y="213" text-anchor="middle" font-family="cursive, sans-serif" font-size="18" fill="#2563eb">H</text>
+  <circle cx="222" cy="173" r="3.5" fill="#2563eb"/>
+  <path d="M 234 169 L 242 177 M 242 169 L 234 177" stroke="#2563eb" stroke-width="2"/>
+  <!-- Red teacher mark pointing to missing lone pair -->
+  <circle cx="230" cy="73" r="16" fill="none" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="4,2"/>
+  <text x="255" y="68" font-family="cursive, sans-serif" font-size="13" font-weight="700" fill="#dc2626">Missing lone pair! -1</text>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 160" width="480" height="160">
+  <rect width="480" height="160" fill="#fafafa"/>
+  <g transform="translate(65, 40)">
+    <rect x="0" y="0" width="350" height="44" fill="#ffffff" stroke="#18181b" stroke-width="2"/>
+    <text x="35" y="28" text-anchor="middle" font-family="monospace" font-size="15" fill="#18181b">18</text>
+    <text x="315" y="28" text-anchor="middle" font-family="monospace" font-size="15" fill="#18181b">74</text>
+    <text x="35" y="68" text-anchor="middle" font-family="cursive, sans-serif" font-size="13" fill="#2563eb">i=1 (skipped!)</text>
+    <rect x="350" y="0" width="55" height="44" fill="#fee2e2" stroke="#dc2626" stroke-width="2" stroke-dasharray="4,2"/>
+    <text x="377" y="28" text-anchor="middle" font-family="monospace" font-size="13" fill="#dc2626">A[5]?</text>
+    <text x="377" y="68" text-anchor="middle" font-family="cursive, sans-serif" font-size="12" font-weight="700" fill="#dc2626">Crash!</text>
+  </g>
+</svg>

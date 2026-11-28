@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 260" width="480" height="260">
+  <rect width="480" height="260" fill="#fafafa"/>
+  <!-- Ground & Inclined Plane -->
+  <line x1="50" y1="220" x2="430" y2="220" stroke="#18181b" stroke-width="2.5"/>
+  <polygon points="80,220 390,220 390,65" fill="#f4f4f5" stroke="#18181b" stroke-width="2"/>
+  <path d="M 135 220 A 55 55 0 0 0 128 196" fill="none" stroke="#18181b" stroke-width="1.5"/>
+  <text x="142" y="210" font-family="serif" font-style="italic" font-size="16" fill="#18181b">θ = 30°</text>
+  <g transform="translate(245, 138) rotate(-26.56)">
+    <rect x="-32" y="-36" width="64" height="36" fill="#ffffff" stroke="#18181b" stroke-width="2.2"/>
+    <text x="0" y="-13" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="600" fill="#18181b">2.0 kg</text>
+    <!-- Student handwritten pencil/blue force arrows -->
+    <line x1="0" y1="-36" x2="0" y2="-85" stroke="#2563eb" stroke-width="2" stroke-dasharray="4,2"/>
+    <polygon points="0,-90 -4,-80 4,-80" fill="#2563eb"/>
+    <text x="8" y="-76" font-family="cursive, sans-serif" font-size="13" fill="#2563eb">R</text>
+    <line x1="32" y1="-18" x2="78" y2="-18" stroke="#2563eb" stroke-width="2"/>
+    <polygon points="83,-18 73,-22 73,-14" fill="#2563eb"/>
+    <text x="52" y="-26" font-family="cursive, sans-serif" font-size="12" fill="#2563eb">f</text>
+    <line x1="-32" y1="-18" x2="-92" y2="-18" stroke="#2563eb" stroke-width="2"/>
+    <polygon points="-97,-18 -87,-22 -87,-14" fill="#2563eb"/>
+    <text x="-112" y="-25" font-family="cursive, sans-serif" font-size="13" fill="#2563eb">mg cosθ</text>
+  </g>
+  <!-- Student vertical mg arrow -->
+  <line x1="237" y1="122" x2="237" y2="195" stroke="#52525b" stroke-width="1.8" stroke-dasharray="3,2"/>
+  <polygon points="237,200 233,190 241,190" fill="#52525b"/>
+  <text x="244" y="192" font-family="cursive, sans-serif" font-size="12" fill="#52525b">mg</text>
+  <!-- Teacher Red Pen Circle & Cross -->
+  <ellipse cx="148" cy="175" rx="34" ry="15" fill="none" stroke="#dc2626" stroke-width="2.2" transform="rotate(-20 148 175)"/>
+  <path d="M 102 150 L 116 164 M 116 150 L 102 164" stroke="#dc2626" stroke-width="2.5"/>
+  <text x="65" y="135" font-family="cursive, sans-serif" font-size="12" font-weight="700" fill="#dc2626">Use sin θ!</text>
+</svg>

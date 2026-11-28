@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 250" width="480" height="250">
+  <rect width="480" height="250" fill="#fafafa"/>
+  <path d="M 150 60 L 150 200 Q 150 212 162 212 L 318 212 Q 330 212 330 200 L 330 60" fill="none" stroke="#18181b" stroke-width="2.5"/>
+  <rect x="152" y="120" width="176" height="90" fill="#f4f4f5"/>
+  <rect x="180" y="108" width="28" height="24" fill="#ffffff" stroke="#18181b" stroke-width="1.8"/>
+  <rect x="220" y="112" width="26" height="22" fill="#ffffff" stroke="#18181b" stroke-width="1.8"/>
+  <rect x="285" y="35" width="8" height="145" rx="4" fill="#ffffff" stroke="#18181b" stroke-width="1.5"/>
+  <circle cx="289" cy="182" r="8" fill="#18181b"/>
+  <!-- Student blue notes -->
+  <text x="165" y="88" font-family="cursive, sans-serif" font-size="12" fill="#2563eb">Only E = m_ice × l_f !!</text>
+  <path d="M 195 92 L 195 106" stroke="#2563eb" stroke-width="1.5"/>
+  <!-- Teacher Red Correction -->
+  <text x="22" y="175" font-family="cursive, sans-serif" font-size="12" font-weight="700" fill="#dc2626">+ Melted ice warms 0°C → T!</text>
+  <line x1="160" y1="90" x2="270" y2="90" stroke="#dc2626" stroke-width="2"/>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" width="600" height="380">
+  <rect width="600" height="380" fill="#fcfcfa" stroke="#e4e4e7" stroke-width="2"/>
+  <text x="24" y="34" font-family="sans-serif" font-size="14" font-weight="700" fill="#18181b">Q2. (Heat &amp; Gases) 0.050 kg of ice at 0 °C is mixed with 0.200 kg of water at 80 °C.</text>
+  <text x="24" y="54" font-family="sans-serif" font-size="13" fill="#3f3f46">Find the final temperature T of the mixture. (c = 4200 J kg⁻¹ °C⁻¹, l_f = 3.34 × 10⁵ J kg⁻¹)</text>
+  <line x1="24" y1="120" x2="576" y2="120" stroke="#e4e4e7" stroke-width="1"/>
+  <line x1="24" y1="170" x2="576" y2="170" stroke="#e4e4e7" stroke-width="1"/>
+  <line x1="24" y1="220" x2="576" y2="220" stroke="#e4e4e7" stroke-width="1"/>
+  <line x1="24" y1="270" x2="576" y2="270" stroke="#e4e4e7" stroke-width="1"/>
+  <text x="36" y="112" font-family="cursive, sans-serif" font-size="15" fill="#2563eb">Heat lost by hot water = Heat gained by ice</text>
+  <text x="36" y="162" font-family="cursive, sans-serif" font-size="15" fill="#2563eb">0.200 × 4200 × (80 - T) = 0.050 × 3.34 × 10⁵</text>
+  <text x="36" y="212" font-family="cursive, sans-serif" font-size="15" fill="#2563eb">840(80 - T) = 16700  =&gt;  T = 60.1 °C</text>
+  <path d="M 410 145 L 430 165 M 430 145 L 410 165" stroke="#dc2626" stroke-width="3"/>
+  <text x="440" y="160" font-family="cursive, sans-serif" font-size="13" font-weight="700" fill="#dc2626">Missing + m_ice c (T - 0)!</text>
+  <text x="36" y="262" font-family="cursive, sans-serif" font-size="14" fill="#dc2626">訂正: 0.2(4200)(80-T) = 0.05(3.34e5) + 0.05(4200)(T-0) =&gt; T = 48.1 °C</text>
+</svg>
