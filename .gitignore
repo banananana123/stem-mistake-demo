@@ -10,9 +10,9 @@ __pycache__/
 .env
 .env.local
 
-# Data & Runtime Uploads
-data/
-uploads/
+# Data & Runtime Uploads (root only)
+/data/
+/uploads/
 
 # Next.js & Node
 frontend/node_modules/
